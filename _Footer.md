@@ -1,1 +1,0 @@
-Git 컨벤션 가이드 → https://github.com/iabacus2024dev/backend/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C
