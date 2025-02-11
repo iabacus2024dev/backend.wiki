@@ -1,3 +1,5 @@
 Git 컨벤션 가이드 → https://github.com/iabacus2024dev/backend/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C
 
 코드 스타일 가이드 → https://github.com/iabacus2024dev/backend/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C
+
+.env 관리 → https://github.com/iabacus2024dev/backend/wiki/.env-%EA%B4%80%EB%A6%AC
