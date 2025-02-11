@@ -41,3 +41,18 @@ issue label 명/요구사항-기능사항#issue 번호
 ```plaintext
 feature/REQ01-FUN01#001
 ```
+
+
+## 4. Commit Message
+ 
+**형식** 
+ 
+```plaintext
+issue label 명: 작업 내용
+```
+
+**예시**
+```plaintext
+feature: 회원 등록 API 구현
+refactor: 회원 수정 API 코드 리팩토링
+```
