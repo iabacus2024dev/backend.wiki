@@ -34,7 +34,7 @@ Git 작업 시 일관성을 유지하기 위한 컨벤션입니다.
 **형식** 
  
 ```plaintext
-issue label 명/요구사항-기능사항#issue 번호
+{issue label 명}/{요구사항-기능사항}#{issue 번호}
 ```
 
 **예시**
@@ -48,7 +48,7 @@ feature/REQ01-FUN01#001
 **형식** 
  
 ```plaintext
-issue label 명: 작업 내용
+{issue label 명}:{작업 내용}
 ```
 
 **예시**
