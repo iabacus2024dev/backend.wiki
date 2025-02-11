@@ -1,1 +1,1 @@
-Welcome to the backend wiki!
+백엔드 위키입니다.
