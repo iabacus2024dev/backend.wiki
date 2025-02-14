@@ -21,12 +21,12 @@ Git 작업 시 일관성을 유지하기 위한 컨벤션입니다.
 **형식** 
  
 ```plaintext
-{issue label 명}/{요구사항-기능사항}#{issue 번호}
+{issue label 명}/{도메인명}#{issue 번호}
 ```
 
 **예시**
 ```plaintext
-feature/[REQ-01-01][FUN-01]#001
+feature/회원관리/#001
 ```
 ![브랜치 생성](https://github.com/user-attachments/assets/7b291be6-6738-48fc-888d-e407c8212b94)   
 
