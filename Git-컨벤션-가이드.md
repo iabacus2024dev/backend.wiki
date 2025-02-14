@@ -11,7 +11,7 @@ Git 작업 시 일관성을 유지하기 위한 컨벤션입니다.
 
 **예시**
 ```plaintext
-[REQ01-FUN01] 회원 등록 메인 화면
+[REQ-01-01][FUN-01] 회원 등록 메인 화면
 ```
 ![Issue 작성법](https://github.com/user-attachments/assets/15053893-ecae-4685-9d9f-db187ffed324)
 
@@ -26,7 +26,7 @@ Git 작업 시 일관성을 유지하기 위한 컨벤션입니다.
 
 **예시**
 ```plaintext
-feature/REQ01-FUN01#001
+feature/[REQ-01-01][FUN-01]#001
 ```
 ![브랜치 생성](https://github.com/user-attachments/assets/7b291be6-6738-48fc-888d-e407c8212b94)   
 
