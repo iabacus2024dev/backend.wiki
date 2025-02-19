@@ -39,7 +39,7 @@
 
 > **참고**  
 Resource를 가져오는 `GET` 메소드는 `PathVariable`을 사용하고, **정렬(sort)이나 필터링**을 하는 경우 `QueryParam`을 사용하는 것이 옳은 방법이다.  
-[[번역] Path Variable과 Query Parameter는 언제 사용해야 할까? | Integerous DevLog](https://www.notion.so/Path-Variable-Query-Parameter-Integerous-DevLog-5ff1322fac1b4200a998554ad0314800?pvs=21)
+[[번역] Path Variable과 Query Parameter는 언제 사용해야 할까? | Integerous DevLog](https://ryan-han.com/post/translated/pathvariable_queryparam/)
 >
 
 <hr>
