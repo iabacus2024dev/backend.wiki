@@ -5,3 +5,5 @@
 [.env 관리](https://github.com/iabacus2024dev/backend/wiki/%5B%ED%95%84%EC%88%98%5D-.env-%EA%B4%80%EB%A6%AC)
 
 [URI 설계 규칙](https://github.com/iabacus2024dev/backend/wiki/URI-%EC%84%A4%EA%B3%84-%EA%B7%9C%EC%B9%99)
+
+[메서드 명명 규칙](https://github.com/iabacus2024dev/backend/wiki/%EB%A9%94%EC%84%9C%EB%93%9C-%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
